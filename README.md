@@ -64,7 +64,7 @@ placement-prediction-major-project/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/placement-prediction.git
+git clone https://github.com/Shankar7318/campus-placement-predictor.git
 cd placement-prediction
 ```
 ## 2. Create Virtual Environmen
