@@ -1,0 +1,90 @@
+{
+    "best_model": "Logistic Regression",
+    "accuracy": 88.37209302325581,
+    "precision": 93.10344827586206,
+    "recall": 90.0,
+    "f1_score": 91.52542372881356,
+    "roc_auc": 94.61538461538461,
+    "features": [
+        "ssc_p",
+        "hsc_p",
+        "degree_p",
+        "etest_p",
+        "gender_encoded",
+        "workex_encoded",
+        "academic_avg",
+        "academic_weighted_avg",
+        "academic_std",
+        "academic_range",
+        "total_improvement",
+        "combined_score",
+        "degree_etest"
+    ],
+    "feature_importance": [
+        {
+            "Feature": "gender_encoded",
+            "Importance": 0.7795534735537185,
+            "Type": "Coefficient Magnitude"
+        },
+        {
+            "Feature": "ssc_p",
+            "Importance": 0.7775447038444049,
+            "Type": "Coefficient Magnitude"
+        },
+        {
+            "Feature": "degree_p",
+            "Importance": 0.6747406536099246,
+            "Type": "Coefficient Magnitude"
+        },
+        {
+            "Feature": "academic_avg",
+            "Importance": 0.6680068799137469,
+            "Type": "Coefficient Magnitude"
+        },
+        {
+            "Feature": "academic_weighted_avg",
+            "Importance": 0.657073776544469,
+            "Type": "Coefficient Magnitude"
+        },
+        {
+            "Feature": "combined_score",
+            "Importance": 0.39991368285025897,
+            "Type": "Coefficient Magnitude"
+        },
+        {
+            "Feature": "workex_encoded",
+            "Importance": 0.3935036590722906,
+            "Type": "Coefficient Magnitude"
+        },
+        {
+            "Feature": "total_improvement",
+            "Importance": 0.38373467635170316,
+            "Type": "Coefficient Magnitude"
+        },
+        {
+            "Feature": "academic_std",
+            "Importance": 0.28852075888263307,
+            "Type": "Coefficient Magnitude"
+        },
+        {
+            "Feature": "hsc_p",
+            "Importance": 0.2317853164746634,
+            "Type": "Coefficient Magnitude"
+        },
+        {
+            "Feature": "etest_p",
+            "Importance": 0.21431463835887285,
+            "Type": "Coefficient Magnitude"
+        },
+        {
+            "Feature": "academic_range",
+            "Importance": 0.08827436134051185,
+            "Type": "Coefficient Magnitude"
+        },
+        {
+            "Feature": "degree_etest",
+            "Importance": 0.02494925891049247,
+            "Type": "Coefficient Magnitude"
+        }
+    ]
+}

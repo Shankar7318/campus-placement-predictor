@@ -1,0 +1,14 @@
+Feature,Importance,Type
+gender_encoded,0.7795534735537185,Coefficient Magnitude
+ssc_p,0.7775447038444049,Coefficient Magnitude
+degree_p,0.6747406536099246,Coefficient Magnitude
+academic_avg,0.6680068799137469,Coefficient Magnitude
+academic_weighted_avg,0.657073776544469,Coefficient Magnitude
+combined_score,0.39991368285025897,Coefficient Magnitude
+workex_encoded,0.3935036590722906,Coefficient Magnitude
+total_improvement,0.38373467635170316,Coefficient Magnitude
+academic_std,0.28852075888263307,Coefficient Magnitude
+hsc_p,0.2317853164746634,Coefficient Magnitude
+etest_p,0.21431463835887285,Coefficient Magnitude
+academic_range,0.08827436134051185,Coefficient Magnitude
+degree_etest,0.02494925891049247,Coefficient Magnitude
